@@ -24,7 +24,7 @@ an idea, show something to someone, and throw it away, or keep it in your browse
 playground's toolbar links to it.
 
 **Open an empty playground:** <https://joomla-projects.github.io/joomla-playground/?new>. Every address with
-parameters starts a playground (see [Setting up a playground with a link](#setting-up-a-playground-with-a-link)).
+parameters starts a playground.
 
 After a few seconds you see Joomla's administrator, already logged in as a Super User. Everything runs in your
 browser: PHP is compiled to WebAssembly, and the site and its database live in the tab's memory. Nothing is
@@ -115,7 +115,7 @@ On the right:
   moves on after each release (6.4-dev after 6.3.0). A saved site keeps the version it was made with.
 - **PHP** switches the PHP version (8.3, 8.4 or 8.5): a saved site reopens with it, a temporary playground starts
   again from the same link.
-- The Super User's name and password (see [Logging in](#logging-in)). Hover over the database driver for
+- The Super User's name and password. Hover over the database driver for
   timings.
 
 **Temporary or saved?**
@@ -228,12 +228,12 @@ Its private key is gone, so it does no harm, and the next Joomla update replaces
 ## Running your own copy
 
 The playground is a static website: build it once and host it on any web server with HTTPS, such as GitHub
-Pages. See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for building, running it locally and the tests.
+Pages. See [docs/DEVELOPMENT.md](https://github.com/joomla-projects/joomla-playground/blob/main/docs/DEVELOPMENT.md) for building, running it locally and the tests.
 
 ## How it works and what is next
 
-- [docs/REPORT.md](docs/REPORT.md): how it works, what was tried and measured.
-- [docs/PLAN.md](docs/PLAN.md): what comes next, such as choosing Joomla and PHP versions, installing
+- [docs/REPORT.md](https://github.com/joomla-projects/joomla-playground/blob/main/docs/REPORT.md): how it works, what was tried and measured.
+- [docs/PLAN.md](https://github.com/joomla-projects/joomla-playground/blob/main/docs/PLAN.md): what comes next, such as choosing Joomla and PHP versions, installing
   extensions from a URL, and blueprints that set up a site.
 
 Comparable to [WordPress Playground](https://wordpress.org/playground/), whose PHP-in-WebAssembly runtime it
