@@ -2,6 +2,7 @@
     "getting-started": {
         "introduction-to-joomla.md": "Introduction to Joomla!",
         "joomla-core-features.md": "Joomla Core Features",
+        "joomla-playground.md": "The Joomla Playground",
         "hosting-setup.md": "Hosting Setup",
         "installing-joomla.md": "Installing Joomla",
         "logging-in-to-joomla.md": "Logging in to Joomla",
