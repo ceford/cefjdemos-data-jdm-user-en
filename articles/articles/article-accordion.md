@@ -65,7 +65,7 @@ Save the edit form and then go to an article, custom module or any other compone
 
 1. Open an article or custom HTML field using TinyMCE.
 2. Enter a heading or line of text.
-3. Select the text and click the Accordion button.
+3. Select the line of text and then the Accordion button.
 4. Add content beneath the heading.
 5. Save and Preview the result.
 
@@ -84,7 +84,7 @@ The default behaviour is to show the accordion *open* to show the accordion body
 
 ### Exclusive accordions
 
-Single accordions can be placed anywhere in a body of text and be individually open or closed. Sometimes it is desirable to have only one accordion open among a collection of related accordions, known collectively as exclusive accordions. This is achieved by adding a common `name` attribute to the details tag, as in this example:
+Single accordions can be placed anywhere in a body of text and be individually opened or closed. Sometimes it is desirable to have only one accordion open among a collection of related accordions, known collectively as exclusive accordions. This is achieved by adding a common `name` attribute to the details tag, as in this example:
 
 ```
 <details class="mce-accordion" open="open" name="exclusive">
@@ -182,3 +182,7 @@ The following example uses bootstrap classes in the HTML:
 
 - [Accordion Pattern (Sections With Show/Hide Functionality)](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/) from the [Aria Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/)
 - [Native Accordions in Joomla: Accessible, Semantic, and Bootstrap-Friendly](https://magazine.joomla.org/issues/2026/february-2026/native-accordions-in-joomla-accessible-semantic-and-bootstrap-friendly) by [Brian Teeman](https://brian.teeman.net)
+
+
+
+
