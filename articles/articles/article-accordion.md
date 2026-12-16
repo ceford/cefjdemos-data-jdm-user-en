@@ -98,7 +98,7 @@ Single accordions can be placed anywhere in a body of text and be individually o
 ```
 The name can be anything suitable, so you can have several different exclusive accordions in a single document. Here is an example:
 
-<div class="p-2 border border-1">
+<div class="p-2 border border-1 mb-3">
 <details class="mce-accordion" open="open" name="exclusive">
 <summary>Accordion Item 1</summary>
 <p>Some text for item 1.</p>
@@ -106,6 +106,36 @@ The name can be anything suitable, so you can have several different exclusive a
 <details class="mce-accordion" name="exclusive">
 <summary>Accordion Item 2</summary>
 <p>Some text for item 2.</p>
+</details>
+</div>
+
+## Styling Accordions with Bootstrap Classes
+
+Bootstrap provides a number of utility classes, such as `color`, `padding`, `border` and `backgound` that you can enter directly into html. Example:
+
+```html
+<div class="p-2 border border-1">
+<details class="mce-accordion" open="open" name="example">
+<summary class="p-3 bg-primary-subtle border border-primary">Accordion Item 1</summary>
+<p class="p-3 border border-1 bg-light">Some text for item 1.</p>
+</details>
+<details class="mce-accordion" name="example">
+<summary class="p-3 bg-primary-subtle border border-primary">Accordion Item 2</summary>
+<p class="p-3 border border-1 bg-light">Some text for item 2.</p>
+</details>
+</div>
+```
+
+Which renders like this:
+
+<div class="p-2 border border-1 mb-3">
+<details class="mce-accordion" open="open" name="example">
+<summary class="p-3 bg-primary-subtle border border-primary">Accordion Item 1</summary>
+<p class="p-3 border border-1 bg-light">Some text for item 1.</p>
+</details>
+<details class="mce-accordion" name="example">
+<summary class="p-3 bg-primary-subtle border border-primary">Accordion Item 2</summary>
+<p class="p-3 border border-1 bg-light">Some text for item 2.</p>
 </details>
 </div>
 
@@ -164,19 +194,6 @@ summary {
 3. Use Bootstrap CSS variables for long-term compatibility
 
 If you do choose to create layout overrides, keep the `<details>` and `<summary>` structure intact. Replacing them with generic `<div>` markup means rebuilding accessibility from scratch.
-
-The following example uses bootstrap classes in the HTML:
-
-<div class="p-2 border border-1">
-<details class="mce-accordion" open="open" name="example">
-<summary class="p-3 bg-primary-subtle border border-primary">Accordion Item 1</summary>
-<p class="p-3 border border-1 bg-light">Some text for item 1.</p>
-</details>
-<details class="mce-accordion" name="example">
-<summary class="p-3 bg-primary-subtle border border-primary">Accordion Item 2</summary>
-<p class="p-3 border border-1 bg-light">Some text for item 2.</p>
-</details>
-</div>
 
 ## Sources
 
