@@ -199,7 +199,4 @@ If you do choose to create layout overrides, keep the `<details>` and `<summary>
 
 - [Accordion Pattern (Sections With Show/Hide Functionality)](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/) from the [Aria Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/)
 - [Native Accordions in Joomla: Accessible, Semantic, and Bootstrap-Friendly](https://magazine.joomla.org/issues/2026/february-2026/native-accordions-in-joomla-accessible-semantic-and-bootstrap-friendly) by [Brian Teeman](https://brian.teeman.net)
-
-
-
-
+- [Bootstrap Quick Start](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
