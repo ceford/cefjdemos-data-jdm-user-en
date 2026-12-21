@@ -53,6 +53,7 @@
         "global-configuration.md": "Global Configuration",
         "site-offline.md": "Site Offline",
         "smtp-mail-gmail.md": "SMTP mail and Gmail",
+        "email-with-oa2.md":"Sending Email Using OAuth 2.0",
         "the-htaccess-file.md": "The htaccess.txt file",
         "robots-txt-file.md": "The robots.txt file",
         "adding-www-to-a-url.md": "Adding www to a URL",
